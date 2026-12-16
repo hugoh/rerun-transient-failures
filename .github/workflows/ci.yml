@@ -47,7 +47,7 @@ jobs:
   release:
     needs: ci-gate
     if: github.event_name == 'push'
-    uses: hugoh/gh-workflows/.github/workflows/release.yml@8d17bc6b4d7edc0bbec893e0466eb0ba60728721 # v1.40.27
+    uses: hugoh/gh-workflows/.github/workflows/release.yml@b6de28b251bf293079c8ca2da5937070fd4e5dd7 # v1.44.0
     permissions:
       contents: write
     with:
